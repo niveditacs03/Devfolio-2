@@ -10,14 +10,20 @@
   },
   "compilerOptions": {
     "paths": {
-      "three/webgpu": ["node_modules/three/build/three.webgpu.js"],
-      "three/tsl": ["node_modules/three/build/three.tsl.js"]
+      "three/webgpu": [
+        "node_modules/three/build/three.webgpu.js"
+      ],
+      "three/tsl": [
+        "node_modules/three/build/three.tsl.js"
+      ]
     }
   },
   "devDependencies": {
     "vite": "^8.0.13"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
     "three": "^0.184.0"
   }
 }
